@@ -21,5 +21,6 @@ flowchart LR
 3. [Verification Method](03-Verification-Method.md)
 4. [Phase 1 Results](04-Phase-1-Results.md)
 5. [Limitations and Roadmap](05-Limitations-and-Roadmap.md)
+6. [Phase 2/3 Research Increment](06-Phase-2-3-Research-Increment.md)
 
-The [CIGP Research Manifesto](../MANIFESTO.md) states the project's methodological commitments. The repository [README](../README.md) provides the reproducible commands.
+The [CIGP Research Manifesto](https://github.com/Ciprian-LocalPulse/CIGP-Protocol/blob/main/MANIFESTO.md) states the project's methodological commitments. The repository [README](https://github.com/Ciprian-LocalPulse/CIGP-Protocol/blob/main/README.md) provides the reproducible commands.

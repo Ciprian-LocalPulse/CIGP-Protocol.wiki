@@ -12,6 +12,8 @@ flowchart LR
     A --> M[Verification method]
     M --> R[Phase 1 results]
     R --> L[Limitations and roadmap]
+    L --> E[Evidence graph]
+    E --> C[Reproducibility capsule]
 ```
 
 ## Reading Order
@@ -22,5 +24,8 @@ flowchart LR
 4. [Phase 1 Results](04-Phase-1-Results.md)
 5. [Limitations and Roadmap](05-Limitations-and-Roadmap.md)
 6. [Phase 2/3 Research Increment](06-Phase-2-3-Research-Increment.md)
+7. [Evidence Graph](07-Evidence-Graph.md)
+8. [Reproducibility Capsule](08-Reproducibility-Capsule.md)
+9. [Receipt Standard and Position](09-Receipt-Standard-and-Position.md)
 
 The [CIGP Research Manifesto](https://github.com/Ciprian-LocalPulse/CIGP-Protocol/blob/main/MANIFESTO.md) states the project's methodological commitments. The repository [README](https://github.com/Ciprian-LocalPulse/CIGP-Protocol/blob/main/README.md) provides the reproducible commands.
